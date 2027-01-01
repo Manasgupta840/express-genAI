@@ -10,9 +10,10 @@ var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, ge
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.textInputService = void 0;
+require("dotenv/config");
 const generative_ai_1 = require("@google/generative-ai");
-const API_KEY = "AIzaSyCNjJEPln2NKN1VzvitPZ6ASN9sWLksGHU";
-// Access your API key as an environment variable (see "Set up your API key" above)
+// Set GEMINI_API_KEY in a .env file
+const API_KEY = process.env.GEMINI_API_KEY || "";
 const genAI = new generative_ai_1.GoogleGenerativeAI(API_KEY);
 const gemini_pro_model = genAI.getGenerativeModel({ model: "gemini-pro" });
 function textInputService(prompt) {

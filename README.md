@@ -7,7 +7,7 @@ Express, TypeScript, TypeORM, MongoDB, Google Gemini, Swagger
 
 ## Run it
 1. Start MongoDB on port 27017.
-2. Add your own Gemini API key in `src/services/genAiService.ts`. Never commit it.
+2. Create a `.env` file in the project folder containing `GEMINI_API_KEY=your_key`. Git ignores this file, so your key stays private.
 3. Run `npm install`, then `npm run start:backend`.
 
 The API runs on port 3001, with docs at `/api-docs`.

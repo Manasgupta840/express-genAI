@@ -1,8 +1,9 @@
+import "dotenv/config";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const API_KEY = "AIzaSyCNjJEPln2NKN1VzvitPZ6ASN9sWLksGHU";
+// Set GEMINI_API_KEY in a .env file
+const API_KEY = process.env.GEMINI_API_KEY || "";
 
-// Access your API key as an environment variable (see "Set up your API key" above)
 const genAI = new GoogleGenerativeAI(API_KEY);
 
 const gemini_pro_model = genAI.getGenerativeModel({ model: "gemini-pro" });
